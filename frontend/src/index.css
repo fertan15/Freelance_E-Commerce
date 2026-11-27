@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  color: #18231f;
+  background: #f7f8f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+::selection { background: #d7e9dd; }
+
+.page-shell { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+.display-font { font-family: Manrope, 'DM Sans', sans-serif; letter-spacing: -.045em; }
+.surface { background: #fff; border: 1px solid #e8ebe7; border-radius: 20px; }
+.field { width: 100%; padding: 12px 14px; border: 1px solid #dfe5df; border-radius: 11px; outline: 0; background: #fff; transition: border-color .2s, box-shadow .2s; }
+.field:focus { border-color: #589477; box-shadow: 0 0 0 3px rgba(40,107,82,.12); }
+.field-label { display: block; margin-bottom: 7px; color: #34443b; font-size: .85rem; font-weight: 600; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 999px; padding: 11px 18px; font-size: .9rem; font-weight: 700; transition: .2s ease; }
+.btn-primary { background: #286b52; color: white; border: 1px solid #286b52; }
+.btn-primary:hover { background: #1e523e; transform: translateY(-1px); }
+.btn-secondary { background: white; color: #263d31; border: 1px solid #dfe5df; }
+.btn-secondary:hover { background: #f1f5f1; }
+.btn-ghost { background: transparent; color: #44554b; border: 1px solid transparent; }
+.btn-ghost:hover { background: #f0f3ef; }
+.btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.eyebrow { color: #286b52; font-size: .73rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.muted { color: #66736d; }
+.tag { display: inline-flex; padding: 5px 10px; background: #f0f4f1; color: #456253; border-radius: 999px; font-size: .76rem; font-weight: 600; }
+.skeleton { background: linear-gradient(90deg, #edf0ed 25%, #f7f8f6 50%, #edf0ed 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border-radius: 12px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+@media (max-width: 640px) {
+  .page-shell { width: min(100% - 32px, 1180px); }
+}
